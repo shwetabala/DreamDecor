@@ -1,0 +1,33 @@
+.room-panel {
+    -fx-background-radius: 25;
+}
+
+.list-panel {
+    -fx-background-color: #2f355c;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+
+.list-panel .label { 
+    -fx-text-fill: white; 
+}
+
+.list-panel .check-box {
+    -fx-text-fill: white;
+}
+
+.chat-panel {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+
+.button {
+    -fx-background-color: #6c7bff;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+}
+
+.root {
+    -fx-font-family: "Avenir";
+}
